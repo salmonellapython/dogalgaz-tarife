@@ -6,6 +6,7 @@
   "kademe1Fiyat": 10.625,
   "kademe2Fiyat": 18.00,
   "duzeltmeKatsayisi": 1.00,
+  "dagitimBedeli": 3.20,
   "iller": [
     {
       "kod": 1,
