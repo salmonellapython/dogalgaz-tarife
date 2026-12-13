@@ -147,7 +147,7 @@
     <!-- TÜRKÇE METİN -->
     <div id="contentTr">
       <div class="summary-box">
-        <strong>Kısa Özet:</strong> Doğalgaz Takip uygulaması; adınızı, T.C. kimlik numaranızı, abone/tesisat numaranızı, konumunuzu veya fatura belgelerinizi <strong>toplamaz, sunucuya göndermez ve üçüncü taraflarla paylaşmaz</strong>. Tüm hesaplamalar ve kamera görüntü işleme işlemleri yalnızca kendi cihazınızda (çevrimdışı) gerçekleştirilir.
+        <strong>Kısa Özet:</strong> Uygulama tamamen ücretsiz ve reklamsızdır. Sayaç/fatura bilgileriniz ve kamera görüntüleriniz sunucuya gönderilmez; hesaplamalar ve OCR cihazınızda yapılır. Uygulamada reklam ağı, analiz aracı veya üçüncü taraf veri toplayıcı SDK bulunmaz.
       </div>
 
       <h2>1. Veri Sorumlusu ve Uygulama Kapsamı</h2>
@@ -190,13 +190,13 @@
           <strong>Kamera İzni (<code>android.permission.CAMERA</code>):</strong> Yalnızca kullanıcının kendi isteğiyle <em>"Kamera ile Oku"</em> butonuna basması halinde etkinleştirilir. Kamera görüntüsü, sayacın üzerindeki mekanik endeks rakamlarını Optik Karakter Tanıma (OCR) teknolojisiyle okumak amacıyla <strong>anlık olarak cihazınızın geçici belleğinde (RAM)</strong> işlenir. Çekilen hiçbir fotoğraf cihaz galerisine kaydedilmez, hiçbir sunucuya yüklenmez ve işlem biter bitmez bellekten silinir.
         </li>
         <li>
-          <strong>İnternet Erişimi (<code>android.permission.INTERNET</code>):</strong> Yalnızca güncel BOTAŞ/EPDK birim fiyat katsayılarını içeren salt-okunur tarife dosyasını (<code>fiyatlar.json</code>) indirmek için kullanılır. Cihazdan dışarıya hiçbir kişisel veri veya analitik kimlik gönderilmez.
+          <strong>İnternet Erişimi (<code>android.permission.INTERNET</code>):</strong> Yalnızca tarife dosyasını (<code>fiyatlar.json</code>) indirmek için kullanılır. Sayaç/fatura girdileri ve kamera görüntüleri bu istekle gönderilmez.
         </li>
       </ul>
 
-      <h2>4. Üçüncü Taraf Hizmetler, Reklam ve Analitik</h2>
+      <h2>4. Üçüncü Taraf Hizmetler ve Reklamlar</h2>
       <p>
-        "Uygulama içerisinde yalnızca ekranın alt kısmında yer alan tek bir banner reklam alanı için Google AdMob reklam hizmeti kullanılmaktadır. Google AdMob, ilgili reklamları gösterebilmek amacıyla cihazınızın Reklam Kimliğini (Advertising ID) ve temel cihaz bilgilerini işleyebilir. Google'ın verileri nasıl kullandığını Google Gizlilik ve Şartlar sayfasından inceleyebilirsiniz."
+        Bu uygulama tamamen ücretsiz ve reklamsızdır. Uygulama içerisinde hiçbir reklam ağı (Google Ad&#77;ob vb.), takip aracı (analytics) veya üçüncü taraf veri toplayıcı SDK bulunmamaktadır. Cihazınızın Reklam Kimliği (Advertising ID) toplanmaz ve üçüncü taraflarla hiçbir veri paylaşılmaz.
       </p>
 
       <h2>5. Veri Silme ve Kullanıcı Hakları</h2>
@@ -233,7 +233,7 @@
     <!-- ENGLISH TEXT (FOR GOOGLE PLAY REVIEWERS) -->
     <div id="contentEn" class="hidden">
       <div class="summary-box">
-        <strong>Summary:</strong> Doğalgaz Takip does <strong>not collect, transmit, or share</strong> any personal information, subscriber IDs, location data, or camera images with any external server or third party. All calculations and OCR processing occur strictly on-device.
+        <strong>Summary:</strong> This app is completely free and ad-free. Meter/billing inputs and camera images are not sent to any server; calculations and OCR run on-device. The app does not integrate advertising networks, analytics trackers, or third-party data-collecting SDKs.
       </div>
 
       <h2>1. Overview & Scope</h2>
@@ -252,12 +252,12 @@
       <h2>3. Device Permissions</h2>
       <ul>
         <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Requested only when the user taps <em>"Kamera ile Oku"</em> to scan the digits on a physical gas meter. Video frames are processed transiently in volatile memory (RAM) using on-device Optical Character Recognition (OCR). Images are never saved to storage, never uploaded to any server, and are immediately discarded after recognition.</li>
-        <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Used strictly to fetch a read-only public tariff configuration file (<code>fiyatlar.json</code>). No personal data or device identifiers are transmitted outbound.</li>
+        <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Used only to fetch the public tariff file (<code>fiyatlar.json</code>). Meter/billing inputs and camera images are not sent in this request.</li>
       </ul>
 
-      <h2>4. Third-Party Advertising (Google AdMob)</h2>
+      <h2>4. Third-Party Services &amp; Advertising</h2>
       <p>
-        This app displays a single banner advertisement at the bottom of the screen using <strong>Google AdMob</strong>. Google AdMob may collect and process your device's Advertising ID, IP address, and basic device information to serve and measure ads. You can learn how Google uses data on the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Privacy &amp; Terms</a> page. We do not collect or sell any personal data ourselves.
+        This app is completely free and ad-free. It does not integrate any advertising networks (such as Google Ad&#77;ob), analytics trackers, or third-party data-collecting SDKs. Your device's Advertising ID is never accessed or collected, and no data is shared with third parties.
       </p>
 
       <h2>5. Data Deletion</h2>
@@ -302,3 +302,4 @@
   </script>
 </body>
 </html>
+
